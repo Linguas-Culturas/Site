@@ -123,10 +123,10 @@ const idiomas = {
       credito: 'Professora titular de Latim da FALE/UFMG',
     },
     galeria: [
-      { src: 'assets/fotos-latim/IMG_4094.webp', alt: 'Aula de latim com anotações de vocabulário e tradução no quadro', legenda: 'A língua em contexto', classe: 'foto-grande' },
-      { src: 'assets/fotos-latim/IMG_4096.webp', alt: 'Professora conduzindo uma explicação de latim diante do quadro', legenda: 'Leitura e mediação', classe: 'foto' },
-      { src: 'assets/fotos-latim/IMG_4101.webp', alt: 'Estudante consultando uma atividade de tradução em latim', legenda: 'Do texto à tradução', classe: 'foto' },
-      { src: 'assets/fotos-latim/IMG_4097.webp', alt: 'Professora escrevendo palavras em latim no quadro durante a aula', legenda: 'Palavras em movimento', classe: 'foto-vertical' },
+      { src: 'assets/fotos-latim/IMG_1079.jpg', alt: 'Turma de Latim reunida com os materiais do Passaporte para a Roma Antiga', legenda: 'Nossa turma de Latim', classe: 'foto-grande' },
+      { src: 'assets/fotos-latim/IMG_1071.jpg', alt: 'Estudantes participando de uma atividade em sala de aula', legenda: 'Aprender em grupo', classe: 'foto' },
+      { src: 'assets/fotos-latim/IMG_1072.jpg', alt: 'Estudantes explorando o material didático de Latim', legenda: 'Passaporte para a Roma Antiga', classe: 'foto' },
+      { src: 'assets/fotos-latim/Cópia de Cópia de Cópia de LATIM - 4.jpg', alt: 'Cartaz das oficinas de Latim no COLTEC-UFMG, Passaporte para a Roma Antiga', legenda: 'Oficinas de Latim no COLTEC', classe: 'foto-vertical' },
     ],
   },
   grego: {
