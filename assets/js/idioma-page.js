@@ -7,7 +7,7 @@ const idiomas = {
     apresentacaoImagem: 'assets/fotos-espanhol/WhatsApp Image 2026-10-28 at 19.38.52.jpeg',
     apresentacaoAlt: 'Estudantes participando de uma atividade de espanhol no COLTEC',
     apresentacaoCarrossel: [
-      { src: 'assets/carrosselEspanhol/ESPANHOL - FOTOS JEBS LIMA - 01 09 26  (17).jpg', alt: 'Estudantes em atividade de espanhol no COLTEC' },
+      { src: 'assets/carrosselEspanhol/ESTRÉIA DO SITE - FOTOS JEBS LIMA - 09 11 26 (48) (1).JPG', alt: 'Participantes reunidos durante a estreia do site do projeto' },
       { src: 'assets/carrosselEspanhol/ESPANHOL - FOTOS JEBS LIMA - 01 09 26  (5) (1).jpg', alt: 'Turma reunida durante uma oficina de espanhol' },
       { src: 'assets/carrosselEspanhol/EXPO PICASSO - FOTOS JEBS LIMA - 03 11 26 (24).JPG', alt: 'Estudantes participando da exposição de produções em espanhol' },
       { src: 'assets/carrosselEspanhol/EXPOSIÇÃO PICASSO - FOTOS JEBS LIMA - 05 11 26 (2).JPG', alt: 'Registro de atividade cultural ligada ao espanhol' },
