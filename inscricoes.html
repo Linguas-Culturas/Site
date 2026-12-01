@@ -16,6 +16,8 @@
     .opportunity-card { display: flex; flex-direction: column; align-items: flex-start; min-height: 250px; padding: 28px; color: #102019; background: #fff; border: 1px solid #d4dfd8; border-top: 5px solid #176b4d; border-radius: 14px; }
     .opportunity-card--form { border-top-color: #a48612; }
     .opportunity-card--mandarin { border-top-color: #9e2c2c; }
+    .opportunity-card__video { align-self: stretch; aspect-ratio: 9 / 16; max-height: 360px; margin: -14px -14px 20px; overflow: hidden; border-radius: 10px; background: #102019; }
+    .opportunity-card__video iframe { display: block; width: 100%; height: 100%; border: 0; }
     .opportunity-card__tag { margin: 0 0 12px; color: #176b4d; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
     .opportunity-card h3 { margin: 0 0 12px; font-size: 23px; line-height: 1.2; }
     .opportunity-card p:not(.opportunity-card__tag) { margin: 0 0 18px; color: #596861; line-height: 1.6; }
@@ -28,7 +30,7 @@
     .opportunity-card--form p:not(.opportunity-card__tag) { max-width: 560px; margin: 0; color: rgba(255, 255, 255, .9); }
     .opportunity-card--form .opportunity-card__link { flex: 0 0 auto; min-height: 58px; padding: 17px 25px; color: #102019 !important; background: #c7df21; font-size: 17px; }
     .opportunity-card--form .opportunity-card__link:hover { background: #def147; }
-    @media (max-width: 800px) { .opportunity-grid { grid-template-columns: 1fr; } .opportunity-card { min-height: 0; } }
+    @media (max-width: 800px) { .opportunity-grid { grid-template-columns: 1fr; } .opportunity-card { min-height: 0; } .opportunity-card__video { max-width: 280px; } }
     @media (max-width: 600px) { .opportunity-card--form { flex-direction: column; align-items: flex-start; gap: 20px; } .opportunity-card--form .opportunity-card__link { width: 100%; justify-content: center; } }
   </style>
 </head>
@@ -39,8 +41,8 @@
     <header class="enrollment-opportunities__intro"><p class="institutional-kicker">Próximas turmas</p><h2>Escolha sua oficina</h2><p>Veja o período de cada curso, assista ao convite e faça sua inscrição pelo formulário.</p></header>
     <div class="opportunity-grid" aria-label="Formulário de inscrição e convites das oficinas">
       <article class="opportunity-card opportunity-card--form"><p class="opportunity-card__tag">Inscrições 2027</p><h3>Formulário de inscrição</h3><p>Preencha o formulário para se inscrever nas oficinas.</p><a class="opportunity-card__link" href="https://forms.gle/i7mEe6TwmttpeDfAA" target="_blank" rel="noopener noreferrer">Acessar formulário <span aria-hidden="true">↗</span></a></article>
-      <article class="opportunity-card"><p class="opportunity-card__tag">Italiano</p><h3>Convite Italiano 2027</h3><p>Oficina de fevereiro a junho.</p><a class="opportunity-card__link" href="https://www.youtube.com/shorts/VuGfdtk0jVQ" target="_blank" rel="noopener noreferrer">Assistir ao vídeo <span aria-hidden="true">↗</span></a></article>
-      <article class="opportunity-card opportunity-card--mandarin"><p class="opportunity-card__tag">Mandarim</p><h3>Convite Mandarim 2027</h3><p>Oficina de março a outubro.</p><a class="opportunity-card__link" href="https://www.youtube.com/shorts/lSmoDHZT5So" target="_blank" rel="noopener noreferrer">Assistir ao vídeo <span aria-hidden="true">↗</span></a></article>
+      <article class="opportunity-card"><div class="opportunity-card__video"><iframe src="https://www.youtube.com/embed/VuGfdtk0jVQ" title="Convite Italiano 2027" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="opportunity-card__tag">Italiano</p><h3>Convite Italiano 2027</h3><p>Oficina de fevereiro a junho.</p><a class="opportunity-card__link" href="https://www.youtube.com/shorts/VuGfdtk0jVQ" target="_blank" rel="noopener noreferrer">Assistir no YouTube <span aria-hidden="true">↗</span></a></article>
+      <article class="opportunity-card opportunity-card--mandarin"><div class="opportunity-card__video"><iframe src="https://www.youtube.com/embed/lSmoDHZT5So" title="Convite Mandarim 2027" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="opportunity-card__tag">Mandarim</p><h3>Convite Mandarim 2027</h3><p>Oficina de março a outubro.</p><a class="opportunity-card__link" href="https://www.youtube.com/shorts/lSmoDHZT5So" target="_blank" rel="noopener noreferrer">Assistir no YouTube <span aria-hidden="true">↗</span></a></article>
     </div>
   </div></section>
   <section class="enrollment-notes"><div class="content-wrap"><h2>Antes de se inscrever</h2><div class="note-grid"><article><strong>Gratuitas</strong><p>As oficinas do projeto não cobram mensalidade.</p></article><article><strong>Públicos diversos</strong><p>Cada chamada informa quem pode participar e o nível da turma.</p></article><article><strong>Informações oficiais</strong><p>Use somente os formulários publicados neste site e nos canais do projeto.</p></article></div></div></section>

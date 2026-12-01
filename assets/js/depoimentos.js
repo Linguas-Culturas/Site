@@ -41,6 +41,10 @@ const depoimentosEmVideo = [
     autor: 'Cauã', curso: 'Estudante · Eletrônica', grupo: 'estudantes',
   },
   {
+    idioma: 'frances', idiomaNome: 'Francês', videoId: 'xjGO3RNt9vA',
+    autor: 'Emily e Sofia', curso: 'Estudantes das oficinas de francês', grupo: 'estudantes',
+  },
+  {
     idioma: 'frances', idiomaNome: 'Francês', videoId: 'ukZgR2x6pYo',
     autor: 'Tatiane', curso: 'Ex-aluna do COLTEC · estudante de francês aos 49 anos', grupo: 'estudantes', destaque: true,
   },
@@ -55,6 +59,10 @@ const depoimentosEmVideo = [
   {
     idioma: 'italiano', idiomaNome: 'Italiano', videoId: 'b5ljQosrz5s',
     autor: 'Marilina', curso: 'Professora de italiano', grupo: 'professoras',
+  },
+  {
+    idioma: 'grego', idiomaNome: 'Grego', videoId: '1faxCVANpGA',
+    autor: 'Participantes da oficina', curso: 'Depoimentos · Grego Antigo', grupo: 'estudantes',
   },
 ];
 
@@ -76,7 +84,7 @@ function criarCardVideo(depoimento) {
         <img src="https://img.youtube.com/vi/${depoimento.videoId}/hqdefault.jpg" alt="Miniatura do depoimento de ${depoimento.autor}" loading="lazy">
         <span aria-hidden="true">▶</span>
       </a>`
-    : `<iframe src="https://www.youtube.com/embed/${depoimento.videoId}?rel=0&origin=${encodeURIComponent(window.location.origin)}" title="Depoimento de ${depoimento.autor} sobre as oficinas de francês" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    : `<iframe src="https://www.youtube.com/embed/${depoimento.videoId}?rel=0&origin=${encodeURIComponent(window.location.origin)}" title="Depoimento de ${depoimento.autor} sobre as oficinas de ${depoimento.idiomaNome}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
 
   return `<article class="depoimento-video-card${depoimento.destaque ? ' depoimento-video-card--destaque' : ''}">
     <div class="depoimento-video-media">${midia}</div>
