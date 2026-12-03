@@ -532,6 +532,71 @@
             .descricao .presImg .frances-apresentacao-img {
                 object-position: center 45%;
             }
+        .frances-apresentacao-carousel {
+          position: relative;
+          width: 100%;
+          min-height: 260px;
+          overflow: hidden;
+          background: #121d37;
+        }
+        .frances-apresentacao-carousel__track {
+          display: flex;
+          height: 100%;
+          transition: transform .55s ease;
+        }
+        .frances-apresentacao-carousel__slide {
+          flex: 0 0 100%;
+          min-width: 100%;
+          margin: 0;
+          aspect-ratio: 4 / 3;
+        }
+        .descricao .presImg .frances-apresentacao-carousel__slide img,
+        .descricao .presImg .frances-apresentacao-carousel__slide video {
+          display: block;
+          width: 100%;
+          height: 100%;
+          aspect-ratio: 4 / 3;
+          object-fit: cover;
+          object-position: center;
+        }
+        .frances-apresentacao-carousel__button {
+          position: absolute;
+          z-index: 2;
+          top: 50%;
+          width: 38px;
+          height: 38px;
+          border: 0;
+          border-radius: 50%;
+          color: #202020;
+          background: rgba(255,255,255,.9);
+          font-size: 28px;
+          line-height: 1;
+          cursor: pointer;
+          transform: translateY(-50%);
+        }
+        .frances-apresentacao-carousel__button:hover { background: #fff; }
+        .frances-apresentacao-carousel__button--prev { left: 12px; }
+        .frances-apresentacao-carousel__button--next { right: 12px; }
+        .frances-apresentacao-carousel__footer {
+          position: absolute;
+          z-index: 2;
+          right: 14px;
+          bottom: 12px;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          padding: 7px 10px;
+          border-radius: 99px;
+          color: #fff;
+          background: rgba(0,0,0,.48);
+        }
+        .frances-apresentacao-carousel__dots { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px; max-width: 160px; }
+        .frances-apresentacao-carousel__dots[hidden] { display: none !important; }
+        .frances-apresentacao-carousel__dot { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.55); cursor: pointer; }
+        .frances-apresentacao-carousel__dot[aria-current="true"] { width: 19px; border-radius: 99px; background: goldenrod; }
+        .frances-apresentacao-carousel__counter { font-size: 11px; font-weight: 700; white-space: nowrap; }
+        .frances-apresentacao-carousel__button:focus-visible,
+        .frances-apresentacao-carousel__dot:focus-visible { outline: 3px solid goldenrod; outline-offset: 3px; }
             .descricao .presEffect {
                 margin-bottom: 8px;
                 font-family: Haettenschweiler, 'Arial Narrow Bold', sans-serif;
@@ -742,17 +807,20 @@
           display: flex;
           flex-wrap: wrap;
           align-items: center;
-          gap: 14px;
+          justify-content: center;
+          gap: 22px;
           margin: 30px 0 12px;
           padding: 20px 24px;
           border: 1px solid rgba(184, 134, 11, .3);
           border-radius: 16px;
           background: #fffaf0;
         }
+        .materiais-extra__texto { text-align: center; }
         .materiais-extra p {
           margin: 0;
           font-weight: 700;
         }
+        .materiais-extra__texto span { display: block; margin-top: 4px; color: #6f5b21; font-size: 14px; }
         /*-----------CTA E OUTROS IDIOMAS-----------------------------*/
         .cta-inscricao,
         .explorar-idiomas {

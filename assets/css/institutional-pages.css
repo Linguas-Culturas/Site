@@ -46,6 +46,7 @@ body { margin: 0; font-family: "Miranda Sans", Arial, sans-serif; color: #102019
 .exchange-carousel__button:focus-visible, .exchange-carousel__dot:focus-visible { outline: 3px solid #d9ed43; outline-offset: 3px; }
 .exchange-carousel__footer { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 10px 16px; gap: 14px; }
 .exchange-carousel__dots { display: flex; flex-wrap: wrap; gap: 7px; }
+.exchange-carousel__dots[hidden] { display: none !important; }
 .exchange-carousel__dot { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 50%; background: #b9c8bf; cursor: pointer; transition: width .2s ease, background .2s ease; }
 .exchange-carousel__dot[aria-current="true"] { width: 25px; border-radius: 999px; background: #176b4d; }
 .exchange-carousel__counter { flex: none; color: #586960; font-size: 12px; font-weight: 800; letter-spacing: .08em; }

@@ -19,6 +19,7 @@ document.querySelectorAll('[data-exchange-carousel]').forEach((carousel) => {
     dotsContainer?.appendChild(dot);
     return dot;
   });
+  if (slides.length > 10 && dotsContainer) dotsContainer.hidden = true;
 
   function show(index) {
     current = (index + slides.length) % slides.length;
@@ -35,7 +36,7 @@ document.querySelectorAll('[data-exchange-carousel]').forEach((carousel) => {
   function startAutoplay() {
     if (slides.length < 2) return;
     window.clearInterval(autoplay);
-    autoplay = window.setInterval(() => show(current + 1), 5500);
+    autoplay = window.setInterval(() => show(current + 1), 3200);
   }
 
   function restartAutoplay() { startAutoplay(); }

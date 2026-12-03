@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       dotsContainer.appendChild(dot);
     });
+    if (slides.length > 10) dotsContainer.hidden = true;
 
     function updateSlide() {
       track.style.transform = `translateX(-${index * 100}%)`;
@@ -78,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
       interval = setInterval(() => {
         index = (index + 1) % slides.length;
         updateSlide();
-      }, 4000);
+      }, 3200);
     }
     function resetAutoplay() {
       clearInterval(interval);
