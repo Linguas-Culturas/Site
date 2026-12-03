@@ -82,6 +82,7 @@ body[data-idioma] .curiosidades .info h3.numero {
 .idioma-foto-carousel__button--next { right: 13px; }
 .idioma-foto-carousel__footer { display: flex; justify-content: space-between; align-items: center; min-height: 42px; padding: 9px 14px; background: #fff; }
 .idioma-foto-carousel__dots { display: flex; flex-wrap: wrap; gap: 6px; }
+.idioma-foto-carousel__dots[hidden] { display: none !important; }
 .idioma-foto-carousel__dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 99px; background: #c8d4ce; cursor: pointer; transition: width .2s ease, background .2s ease; }
 .idioma-foto-carousel__dot[aria-current="true"] { width: 24px; background: var(--accent, #176b4d); }
 .idioma-foto-carousel__counter { color: #53635c; font-size: 12px; font-weight: 800; letter-spacing: .08em; }

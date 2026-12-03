@@ -485,6 +485,7 @@
     .team-carousel__button--prev { left: 20px; }
     .team-carousel__button--next { right: 20px; }
     .team-carousel__dots { position: absolute; z-index: 3; right: 28px; bottom: 24px; display: flex; gap: 8px; }
+    .team-carousel__dots[hidden] { display: none !important; }
     .team-carousel__dots button { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.5); cursor: pointer; }
     .team-carousel__dots button.is-active { background: #c7df21; }
     .destaque-img { z-index: auto; }

@@ -629,6 +629,7 @@
         text-align: center;
         margin-top: 10px;
     }
+    .carousel-dots[hidden] { display: none !important; }
     .carousel-dots button {
         display: inline-block;
         width: 10px;
