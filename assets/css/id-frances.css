@@ -738,6 +738,21 @@
           border-radius: 30px;
           background: rgba(218, 165, 32, 0.08);
         }
+        .materiais-extra {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 14px;
+          margin: 30px 0 12px;
+          padding: 20px 24px;
+          border: 1px solid rgba(184, 134, 11, .3);
+          border-radius: 16px;
+          background: #fffaf0;
+        }
+        .materiais-extra p {
+          margin: 0;
+          font-weight: 700;
+        }
         /*-----------CTA E OUTROS IDIOMAS-----------------------------*/
         .cta-inscricao,
         .explorar-idiomas {

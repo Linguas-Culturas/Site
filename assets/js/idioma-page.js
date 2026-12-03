@@ -35,6 +35,17 @@ const idiomas = {
       { src: 'assets/fotos-espanhol/WhatsApp Image 2026-09-08 at 12.23.30 (1).jpeg', alt: 'Materiais utilizados em oficina de espanhol', legenda: 'Espanhol em prática', classe: 'foto' },
       { src: 'assets/fotos-espanhol/IMG_4021.webp', alt: 'Turma de espanhol e professora reunidas em sala de aula', legenda: 'Uma comunidade que aprende junto', classe: 'foto' },
     ],
+    videosTitulo: 'Depoimentos em vídeo',
+    videosKicker: 'Vozes de estudantes',
+    videosIntroducao: 'Estudantes compartilham experiências de aprendizagem e encontros vividos nas oficinas de espanhol do projeto.',
+    videos: [
+      { id: '7ELJ2rBN12Y', titulo: 'Sofia e Isac', etiqueta: 'Depoimento de estudantes', descricao: 'Vivências nas oficinas de espanhol.', grupo: 'Estudantes do COLTEC' },
+      { id: 'Aem0aoWwIxs', titulo: 'Estevão', etiqueta: 'Depoimento de estudante', descricao: 'Vivências nas oficinas de espanhol.', grupo: 'Estudantes do COLTEC' },
+      { id: 'm9i19AW6u84', titulo: 'José', etiqueta: 'Depoimento de estudante', descricao: 'Vivências nas oficinas de espanhol.', grupo: 'Estudantes do COLTEC' },
+      { id: 'RcZC4VGpBPI', titulo: 'Alexandre e Matheus', etiqueta: 'Depoimento de estudantes', descricao: 'Vivências nas oficinas de espanhol.', grupo: 'Estudantes do COLTEC' },
+      { id: 'Z42Zu9HOkA4', titulo: 'Pablo e Victor', etiqueta: 'Depoimento de estudantes', descricao: 'Vivências nas oficinas de espanhol.', grupo: 'Estudantes do COLTEC' },
+      { id: '7wM7dOyLskQ', titulo: 'Maria Eduarda e Mariana', etiqueta: 'Depoimento de estudantes', descricao: 'Vivências nas oficinas de espanhol.', grupo: 'Estudantes do COLTEC' },
+    ],
   },
   mandarim: {
     nome: 'Mandarim', efeito: 'Escuta, escrita e encontros culturais', cor: '#9e2c2c',
@@ -269,10 +280,12 @@ function videos(idioma) {
     (grupos[nome] ||= []).push(video);
     return grupos;
   }, {});
-  const introducao = idioma.nome === 'Mandarim'
+  const introducao = idioma.videosIntroducao || (idioma.nome === 'Mandarim'
     ? 'Do cotidiano das aulas aos intercâmbios internacionais, acompanhe momentos da trajetória do mandarim no projeto.'
-    : `Registros de encontros, atividades e aprendizagens do ${idioma.nome} no projeto.`;
-  return `<section class="videos-idioma" id="videos" aria-labelledby="videos-title"><div class="videos-cabecalho"><div><p class="videos-kicker">Encontros em movimento</p><h2 id="videos-title">Vivências em vídeo</h2></div><p>${introducao}</p></div>${destaque.length ? `<div class="videos-grid videos-grid--destaques">${destaque.map(cardVideo).join('')}</div>` : ''}${Object.entries(porGrupo).map(([titulo, itens]) => `<section class="videos-grupo"><h3>${titulo}</h3><div class="videos-grid videos-grid--secundario">${itens.map(cardVideo).join('')}</div></section>`).join('')}</section>`;
+    : `Registros de encontros, atividades e aprendizagens do ${idioma.nome} no projeto.`);
+  const titulo = idioma.videosTitulo || 'Vivências em vídeo';
+  const kicker = idioma.videosKicker || 'Encontros em movimento';
+  return `<section class="videos-idioma" id="videos" aria-labelledby="videos-title"><div class="videos-cabecalho"><div><p class="videos-kicker">${kicker}</p><h2 id="videos-title">${titulo}</h2></div><p>${introducao}</p></div>${destaque.length ? `<div class="videos-grid videos-grid--destaques">${destaque.map(cardVideo).join('')}</div>` : ''}${Object.entries(porGrupo).map(([titulo, itens]) => `<section class="videos-grupo"><h3>${titulo}</h3><div class="videos-grid videos-grid--secundario">${itens.map(cardVideo).join('')}</div></section>`).join('')}</section>`;
 }
 
 function carrosselFotos(imagens, rotulo) {
