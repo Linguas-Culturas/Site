@@ -199,7 +199,9 @@ const idiomas = {
       { src: 'assets/carrosselGrego/PHOTO-2026-05-30-13-57-27 (1).jpg', alt: 'Estudantes caracterizadas em visita a um espaço histórico' },
       { src: 'assets/carrosselGrego/PHOTO-2026-05-30-13-57-27.jpg', alt: 'Estudantes conversam durante uma atividade em espaço histórico' },
     ],
+    videosTitulo: 'Vídeos',
     videos: [
+      { id: '1faxCVANpGA', titulo: 'Depoimentos da oficina de Grego', descricao: 'Participantes compartilham suas experiências com o curso de grego antigo.', etiqueta: 'Depoimentos', grupo: 'Vídeos da oficina' },
       { id: 'cFblzdl33Rk', titulo: 'Oficina de Grego: música e gastronomia', descricao: 'Uma vivência que aproxima língua, cultura, música e sabores.', etiqueta: 'Oficina' },
       { id: 'G-NUNAwbAoI', titulo: 'Grego no quadro', descricao: 'Um estudante experimenta a escrita grega durante a oficina.', etiqueta: 'Oficina' },
     ],

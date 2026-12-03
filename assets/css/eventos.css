@@ -98,6 +98,49 @@
   background: #ffe58a;
 }
 
+.events-video-section {
+  padding-block: 8px 64px;
+}
+
+.events-video-section__heading {
+  margin-bottom: 24px;
+}
+
+.events-video-section__heading .awards-eyebrow {
+  margin: 0 0 10px;
+}
+
+.events-video-section__heading h2 {
+  margin: 0;
+  color: #5b2f00;
+  font-size: clamp(30px, 4.5vw, 54px);
+  line-height: 1.1;
+}
+
+.events-video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px 24px;
+  align-items: start;
+}
+
+.event-video-embed {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #17120a;
+}
+
+.event-video-embed iframe {
+  position: absolute;
+  inset: 0;
+  left: 50%;
+  width: 70.3125%;
+  height: 100%;
+  border: 0;
+  transform: translateX(-50%);
+}
+
 .event-card__copy {
   padding: 18px;
 }
@@ -163,7 +206,8 @@
 }
 
 @media (max-width: 950px) {
-  .events-list {
+  .events-list,
+  .events-video-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -177,9 +221,13 @@
     min-height: 350px;
   }
 
-  .events-list {
+  .events-list,
+  .events-video-grid {
     grid-template-columns: 1fr;
     gap: 24px;
+  }
+
+  .events-list {
     padding-block: 32px 48px;
   }
 }
