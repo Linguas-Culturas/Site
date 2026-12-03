@@ -201,12 +201,12 @@ const idiomas = {
       credito: 'Professora da FALE/UFMG e autora do prefácio',
     },
     prefacioCarrossel: [
-      { src: 'assets/carrosselGrego/IMG-20240701-WA0008.jpg', alt: 'Atividade da oficina de grego antigo' },
-      { src: 'assets/carrosselGrego/IMG-20240701-WA0012.jpg', alt: 'Estudantes em encontro da oficina de grego' },
-      { src: 'assets/carrosselGrego/IMG-20240709-WA0003.jpg', alt: 'Registro de uma atividade de língua grega' },
-      { src: 'assets/carrosselGrego/IMG-20240820-WA0027.jpg', alt: 'Turma de grego em atividade coletiva' },
-      { src: 'assets/carrosselGrego/IMG-20240924-WA0025.jpg', alt: 'Aula de grego com explicações no quadro' },
-      { src: 'assets/carrosselGrego/PHOTO-2024-09-24-12-24-29 (1).jpg', alt: 'Confraternização da oficina de grego antigo' },
+      { src: 'assets/carrosselGrego/PHOTO-2025-08-11-16-24-07.jpg', alt: 'Material didático de grego antigo do projeto Línguas-Culturas' },
+      { src: 'assets/carrosselGrego/PHOTO-2025-08-19-22-41-34.jpg', alt: 'Apresentação sobre o curso de grego antigo em sala' },
+      { src: 'assets/carrosselGrego/PHOTO-2025-09-29-14-56-50.jpg', alt: 'Participantes do curso de extensão em grego antigo' },
+      { src: 'assets/carrosselGrego/PHOTO-2025-10-08-13-45-23.jpg', alt: 'Aula do curso de grego antigo no COLTEC-UFMG' },
+      { src: 'assets/carrosselGrego/PHOTO-2026-05-30-13-57-27 (1).jpg', alt: 'Estudantes caracterizadas em visita a um espaço histórico' },
+      { src: 'assets/carrosselGrego/PHOTO-2026-05-30-13-57-27.jpg', alt: 'Estudantes conversam durante uma atividade em espaço histórico' },
     ],
     videos: [
       { id: 'cFblzdl33Rk', titulo: 'Oficina de Grego: música e gastronomia', descricao: 'Uma vivência que aproxima língua, cultura, música e sabores.', etiqueta: 'Oficina' },
