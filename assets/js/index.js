@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       dotsContainer.appendChild(dot);
     });
+    if (slides.length > 10) dotsContainer.hidden = true;
 
     function updateSlide() {
       track.style.transform = `translateX(-${index * 100}%)`;

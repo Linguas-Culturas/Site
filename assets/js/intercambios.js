@@ -19,6 +19,7 @@ document.querySelectorAll('[data-exchange-carousel]').forEach((carousel) => {
     dotsContainer?.appendChild(dot);
     return dot;
   });
+  if (slides.length > 10 && dotsContainer) dotsContainer.hidden = true;
 
   function show(index) {
     current = (index + slides.length) % slides.length;

@@ -125,6 +125,9 @@
       { arquivo: 'WhatsApp Image 2026-12-03 at 14.21.13.jpeg', alt: 'Vivência nas oficinas de francês' },
       { arquivo: 'WhatsApp Image 2026-12-03 at 14.21.14.jpeg', alt: 'Encerramento de atividade da turma de francês' },
       { arquivo: 'WhatsApp Video 2026-12-03 at 14.19.24.mp4', alt: 'Vídeo com registros da oficina de francês', video: true },
+      { arquivo: 'fotofinal.jpeg', alt:'Estudantes fazendo croqui de moda'},
+      { arquivo: 'fotofinal2.jpeg', alt: 'Membros do projeto com o livro didático'},
+      { arquivo: 'fotofinal3.jpeg', alt: 'Professora com os livros didáticos'}
     ];
 
     document.querySelectorAll('[data-frances-carousel]').forEach((carrossel) => {
@@ -141,6 +144,7 @@
         carrossel.querySelector('.frances-apresentacao-carousel__dots').append(dot);
         return dot;
       });
+      if (slides.length > 10) carrossel.querySelector('.frances-apresentacao-carousel__dots').hidden = true;
       function mostrar(indice) {
         atual = (indice + slides.length) % slides.length;
         trilho.style.transform = `translateX(-${atual * 100}%)`;

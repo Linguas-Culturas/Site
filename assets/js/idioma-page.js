@@ -385,6 +385,7 @@ function iniciarCarrosseisIdioma(raiz) {
       dotsContainer.appendChild(dot);
       return dot;
     });
+    if (slides.length > 10) dotsContainer.hidden = true;
     function mostrar(indice) {
       atual = (indice + slides.length) % slides.length;
       track.style.transform = `translateX(-${atual * 100}%)`;
