@@ -124,7 +124,6 @@
       { arquivo: 'WhatsApp Image 2026-12-03 at 14.19.29.jpeg', alt: 'Registro de aula de francês' },
       { arquivo: 'WhatsApp Image 2026-12-03 at 14.21.13.jpeg', alt: 'Vivência nas oficinas de francês' },
       { arquivo: 'WhatsApp Image 2026-12-03 at 14.21.14.jpeg', alt: 'Encerramento de atividade da turma de francês' },
-      { arquivo: 'WhatsApp Video 2026-12-03 at 14.19.24.mp4', alt: 'Vídeo com registros da oficina de francês', video: true },
       { arquivo: 'fotofinal.jpeg', alt:'Estudantes fazendo croqui de moda'},
       { arquivo: 'fotofinal2.jpeg', alt: 'Membros do projeto com o livro didático'},
       { arquivo: 'fotofinal3.jpeg', alt: 'Professora com os livros didáticos'}
@@ -133,7 +132,7 @@
     document.querySelectorAll('[data-frances-carousel]').forEach((carrossel) => {
       let atual = 0;
       let intervalo;
-      carrossel.innerHTML = `<div class="frances-apresentacao-carousel__track">${midiasCarrosselFrances.map((midia) => `<figure class="frances-apresentacao-carousel__slide">${midia.video ? `<video controls muted playsinline preload="metadata" aria-label="${midia.alt}"><source src="assets/carrosselFrances/${midia.arquivo}" type="video/mp4"></video>` : `<img src="assets/carrosselFrances/${midia.arquivo}" alt="${midia.alt}" loading="lazy">`}</figure>`).join('')}</div><button class="frances-apresentacao-carousel__button frances-apresentacao-carousel__button--prev" type="button" aria-label="Foto anterior">‹</button><button class="frances-apresentacao-carousel__button frances-apresentacao-carousel__button--next" type="button" aria-label="Próxima foto">›</button><div class="frances-apresentacao-carousel__footer"><div class="frances-apresentacao-carousel__dots" aria-label="Selecionar registro"></div><span class="frances-apresentacao-carousel__counter" aria-live="polite"></span></div>`;
+      carrossel.innerHTML = `<div class="frances-apresentacao-carousel__track">${midiasCarrosselFrances.map((midia) => `<figure class="frances-apresentacao-carousel__slide"><img src="assets/carrosselFrances/${midia.arquivo}" alt="${midia.alt}" loading="lazy"></figure>`).join('')}</div><button class="frances-apresentacao-carousel__button frances-apresentacao-carousel__button--prev" type="button" aria-label="Foto anterior">‹</button><button class="frances-apresentacao-carousel__button frances-apresentacao-carousel__button--next" type="button" aria-label="Próxima foto">›</button><div class="frances-apresentacao-carousel__footer"><div class="frances-apresentacao-carousel__dots" aria-label="Selecionar registro"></div><span class="frances-apresentacao-carousel__counter" aria-live="polite"></span></div>`;
       const trilho = carrossel.querySelector('.frances-apresentacao-carousel__track');
       const slides = [...carrossel.querySelectorAll('.frances-apresentacao-carousel__slide')];
       const dots = slides.map((_, indice) => {
