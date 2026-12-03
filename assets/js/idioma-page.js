@@ -91,6 +91,15 @@ const idiomas = {
         { src: 'assets/carrosselMandarim/WhatsApp Image 2018-06-15 at 20.03.26.jpeg', alt: 'Turma participando de oficina de mandarim em 2018' },
         { src: 'assets/carrosselMandarim/WhatsApp Image 2018-06-29 at 20.19.07.jpeg', alt: 'Estudantes reunidos em uma atividade de mandarim' },
         { src: 'assets/carrosselMandarim/meninas na muralha.jpg', alt: 'Estudantes visitando a Muralha da China' },
+      { src: 'assets/carrosselMandarim/foto cidade proibida.jpeg', alt: 'Registro de visita à Cidade Proibida, em Pequim' },
+      { src: 'assets/carrosselMandarim/foto templo.jpeg', alt: 'Registro de visita cultural a um templo na China' },
+      { src: 'assets/carrosselMandarim/IMG_20250703_140326.jpeg', alt: 'Participantes do projeto em atividade cultural de mandarim' },
+      { src: 'assets/carrosselMandarim/WhatsApp Image 2018-02-08 at 18.17.36 (7).jpeg', alt: 'Estudantes durante uma atividade de mandarim no COLTEC em 2018' },
+      { src: 'assets/carrosselMandarim/WhatsApp Image 2018-06-15 at 20.03.38.jpeg', alt: 'Turma participando de encontro da oficina de mandarim' },
+      { src: 'assets/carrosselMandarim/WhatsApp Image 2018-06-15 at 20.03.49.jpeg', alt: 'Registro de vivência cultural nas oficinas de mandarim' },
+      { src: 'assets/carrosselMandarim/WhatsApp Image 2018-06-15 at 20.04.41.jpeg', alt: 'Participantes reunidos em uma atividade de mandarim' },
+      { src: 'assets/carrosselMandarim/WhatsApp Image 2018-06-15 at 20.07.26.jpeg', alt: 'Memória de encontro da turma de mandarim no COLTEC' },
+      { src: 'assets/carrosselMandarim/WhatsApp Image 2018-06-29 at 20.19.08 (1).jpeg', alt: 'Estudantes em atividade coletiva de mandarim' },
       ],
     },
     galeria: [
@@ -383,7 +392,7 @@ function iniciarCarrosseisIdioma(raiz) {
       dots.forEach((dot, dotIndice) => dot.setAttribute('aria-current', String(dotIndice === atual)));
       contador.textContent = `${atual + 1} / ${slides.length}`;
     }
-    function iniciar() { window.clearInterval(intervalo); intervalo = window.setInterval(() => mostrar(atual + 1), 5500); }
+    function iniciar() { window.clearInterval(intervalo); intervalo = window.setInterval(() => mostrar(atual + 1), 3200); }
     function reiniciar() { window.clearInterval(intervalo); iniciar(); }
     anterior.addEventListener('click', () => { mostrar(atual - 1); reiniciar(); });
     proximo.addEventListener('click', () => { mostrar(atual + 1); reiniciar(); });

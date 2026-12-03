@@ -35,7 +35,7 @@ document.querySelectorAll('[data-exchange-carousel]').forEach((carousel) => {
   function startAutoplay() {
     if (slides.length < 2) return;
     window.clearInterval(autoplay);
-    autoplay = window.setInterval(() => show(current + 1), 5500);
+    autoplay = window.setInterval(() => show(current + 1), 3200);
   }
 
   function restartAutoplay() { startAutoplay(); }

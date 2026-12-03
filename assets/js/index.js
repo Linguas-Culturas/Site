@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
       interval = setInterval(() => {
         index = (index + 1) % slides.length;
         updateSlide();
-      }, 4000);
+      }, 3200);
     }
     function resetAutoplay() {
       clearInterval(interval);

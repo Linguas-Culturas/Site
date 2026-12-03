@@ -77,7 +77,7 @@ function iniciarCarrosselEquipe() {
     dot.addEventListener('click', () => { show(index); restart(); });
     dots.append(dot);
   });
-  const restart = () => { clearInterval(timer); timer = setInterval(() => show(current + 1), 5000); };
+  const restart = () => { clearInterval(timer); timer = setInterval(() => show(current + 1), 3200); };
   carousel.querySelector('.team-carousel__button--prev').addEventListener('click', () => { show(current - 1); restart(); });
   carousel.querySelector('.team-carousel__button--next').addEventListener('click', () => { show(current + 1); restart(); });
   show(0);
