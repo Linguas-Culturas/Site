@@ -106,6 +106,7 @@
           <div class="dropdown">
             <a class="dropdown-link" href="yoartista2025.html">Yo Artista 2025</a>
             <a class="dropdown-link" href="yoartista2026.html">Yo Artista 2026</a>
+            <a class="dropdown-link" href="ceramicas2026.html">Cerâmicas: Grego Antigo</a>
           </div>
         </div>
 
@@ -197,6 +198,7 @@
         <div class="mobile-sub">
           <a href="yoartista2025.html">Yo Artista 2025</a>
           <a href="yoartista2026.html">Yo Artista 2026</a>
+          <a href="ceramicas2026.html">Cerâmicas: Grego Antigo</a>
         </div>
       </details>
 

@@ -817,6 +817,9 @@
     .yo-artista-card--2026 .yo-artista-caption span {
         color: #81c846;
     }
+      .yo-artista-card--ceramicas .yo-artista-caption span {
+          color: #61c6f2;
+      }
     .yo-artista-card:hover .yo-artista-caption span,
     .yo-artista-card:focus-visible .yo-artista-caption span {
         text-decoration: underline;

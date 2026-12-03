@@ -1,0 +1,38 @@
+:root {
+  --color-ceramica-azul: #2395cf;
+  --color-ceramica-azul-escuro: #155c86;
+  --color-preto: #17232b;
+  --gold: var(--color-ceramica-azul);
+  --gold-dark: var(--color-ceramica-azul-escuro);
+  --brown: var(--color-ceramica-azul-escuro);
+  --paper: rgba(35, 149, 207, 0.08);
+}
+
+.lead { color: #244252; }
+.meta-panel { border-left-color: var(--color-ceramica-azul); }
+.meta-panel p { color: #263d4a; }
+.toolbar { border-color: rgba(21, 92, 134, 0.2); }
+.search { border-color: rgba(21, 92, 134, 0.24); }
+.search:focus { box-shadow: 0 0 0 4px rgba(35, 149, 207, 0.2); }
+
+.art-card,
+.art-card:nth-child(even) {
+  border-color: rgba(21, 92, 134, 0.18);
+  background: var(--color-ceramica-azul);
+  box-shadow: 0 18px 44px rgba(21, 92, 134, 0.16);
+}
+
+.art-media {
+  background: #e7f5fc;
+  box-shadow: 0 7px 18px rgba(21, 68, 94, 0.2);
+}
+
+.class-chip {
+  color: #123e58;
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.art-image-button:focus-visible,
+.lightbox-close:focus-visible {
+  outline-color: #0b4f77;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exposição digital permanente de cerâmicas inspiradas no Grego Antigo, produzidas por estudantes do COLTEC-UFMG.">
+  <title>Cerâmicas: Grego Antigo no COLTEC-UFMG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/yoartista2025.css">
+  <link rel="stylesheet" href="assets/css/yoartista2026.css">
+  <link rel="stylesheet" href="assets/css/ceramicas2026.css">
+</head>
+<body>
+  <div data-site-header></div>
+  <script src="assets/js/site-header.js"></script>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Exposição digital · Grego Antigo</p>
+        <h1 id="page-title">Cerâmicas: Grego Antigo no COLTEC-UFMG</h1>
+        <p class="lead">Peças cerâmicas criadas por estudantes do COLTEC-UFMG em diálogo com a língua e as culturas da Grécia Antiga.</p>
+      </div>
+      <aside class="meta-panel" aria-label="Informações da exposição">
+        <strong>Duração</strong>
+        <p>Permanente</p>
+        <strong>Local</strong>
+        <p>Digital</p>
+        <strong>Idealização</strong>
+        <p>Prof. Dr. Fernanda Peçanha Carvalho</p>
+        <strong>Expografia e curadoria</strong>
+        <p>Danielle Helena, Fernanda Peçanha Carvalho e Beatriz Cristeli do Vale</p>
+        <strong>Curadoria digital</strong>
+        <p>Anthonela Ribeiro e Rafael Avansse</p>
+      </aside>
+    </section>
+
+    <section class="toolbar" aria-label="Ferramentas da galeria">
+      <p class="count" id="count"></p>
+      <input class="search" id="search" type="search" placeholder="Buscar por estudante ou turma" aria-label="Buscar cerâmicas por estudante ou turma">
+    </section>
+
+    <section class="gallery" id="gallery" aria-live="polite"></section>
+    <p class="empty-state" id="empty-state">Nenhuma peça encontrada.</p>
+  </main>
+
+  <dialog class="art-lightbox" id="art-lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Fechar imagem ampliada">&times;</button>
+      <img id="lightbox-image" src="" alt="">
+      <p class="lightbox-title" id="lightbox-title"></p>
+    </div>
+  </dialog>
+
+  <script src="ceramicas2026-data.js"></script>
+  <script src="assets/js/ceramicas2026.js"></script>
+</body>
+</html>
