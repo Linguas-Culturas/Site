@@ -17,7 +17,7 @@ const membros = [
   { nome: 'Rafael', foto: 'assets/fotos-carrossel/rafael.png', formacao: 'Técnico em Eletrônica', funcao: 'Pesquisador júnior — Bolsista FAPEMIG', projeto: 'Pesquisa sobre ensino e aprendizagem de línguas' },
   { nome: 'Anthonela', foto: 'assets/fotos-carrossel/anthonela.webp', formacao: 'Técnica em Desenvolvimento de Sistemas', funcao: 'Pesquisadora júnior — Bolsista FAPEMIG', projeto: 'Pesquisa sobre ensino e aprendizagem de línguas' },
   { nome: 'Jebs Lima', foto: 'assets/fotos-carrossel/jebs.jpg', fotoPosicao: '0% 48%', formacao: 'Cinema — Belas Artes', funcao: 'Bolsista de extensão', projeto: 'Línguas-Culturas no COLTEC' },
-  { nome: 'Anna Carla Faltz Silva', foto: 'assets/fotos-carrossel/Anna_Carla_Faltz~.jpeg', formacao: 'Língua Francesa', funcao: 'Professora estagiária — 1º semestre de 2027', projeto: 'Línguas-Culturas no COLTEC' },
+  { nome: 'Anna Carla Faltz Silva', foto: 'assets/fotos-carrossel/Anna_Carla_Faltz.jpeg', formacao: 'Língua Francesa', funcao: 'Professora estagiária — 1º semestre de 2027', projeto: 'Línguas-Culturas no COLTEC' },
   { nome: 'Arabela Vieira dos Santos Silva e Franco', foto: 'assets/fotos-carrossel/Arabela~.jpeg', formacao: 'Língua Francesa', funcao: 'Orientadora — 1º semestre de 2027', projeto: 'Línguas-Culturas no COLTEC' },
   { nome: 'Mariana de Jesus Carvalho', foto: 'assets/fotos-carrossel/Mariana_de_Jesus.jpeg', formacao: 'Língua Espanhola', funcao: 'Bolsista PMET — 2026', projeto: 'Línguas-Culturas no COLTEC' },
   { nome: 'Djeinaba Kane Ba', foto: 'assets/fotos-carrossel/djeinaba~.jpeg', formacao: 'PMET', funcao: 'Monitora PMET — 2023', projeto: 'Línguas-Culturas no COLTEC' },
