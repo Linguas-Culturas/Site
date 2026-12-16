@@ -57,6 +57,10 @@ const depoimentosEmVideo = [
     autor: 'Caroliny', curso: 'Professora de francês', grupo: 'professoras',
   },
   {
+    idioma: 'frances', idiomaNome: 'Francês', videoId: 'nNrj_Kq5zDc',
+    autor: 'Maria Eduarda', curso: 'Professora de francês', grupo: 'professoras',
+  },
+  {
     idioma: 'italiano', idiomaNome: 'Italiano', videoId: 'b5ljQosrz5s',
     autor: 'Marilina', curso: 'Professora de italiano', grupo: 'professoras',
   },
